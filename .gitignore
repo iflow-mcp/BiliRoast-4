@@ -1,0 +1,6 @@
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/

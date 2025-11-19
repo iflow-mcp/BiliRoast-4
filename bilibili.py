@@ -267,7 +267,8 @@ def parse_data(data: Dict[str, Any]) -> tuple[List[str], Optional[str]]:
         return texts, None
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point"""
     try:
         logger.info("启动Bilibili MCP服务器...")
         mcp.run(transport='stdio')
@@ -276,3 +277,6 @@ if __name__ == "__main__":
     except Exception as e:
         logger.error(f"服务器运行时发生错误: {str(e)}")
         raise
+
+if __name__ == "__main__":
+    main()

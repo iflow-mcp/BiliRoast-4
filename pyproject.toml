@@ -1,5 +1,5 @@
 [project]
-name = "biliroast"
+name = "iflow-mcp_biliroast"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -9,3 +9,9 @@ dependencies = [
     "openai>=1.93.0",
     "requests>=2.32.4",
 ]
+
+[project.scripts]
+biliroast = "bilibili:main"
+
+[tool.setuptools]
+py-modules = ["bilibili"]
